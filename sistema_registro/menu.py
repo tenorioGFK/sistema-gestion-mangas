@@ -1,0 +1,12 @@
+def mostrar_menu():
+    print("\n" + "=" * 45)
+    print("   SISTEMA DE GESTIÓN DE MANGAS")
+    print("=" * 45)
+    print("1.- Registrar manga")
+    print("2.- Buscar manga")
+    print("3.- Mostrar mangas")
+    print("4.- Eliminar manga")
+    print("5.- Editar Tomo")
+    print("6.- Mostrar total de tomos")
+    print("7.- Salir")
+    print("=" * 45)
